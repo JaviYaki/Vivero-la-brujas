@@ -1,4 +1,4 @@
-package org.example.examen;
+package org.example.examen.controller;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;
