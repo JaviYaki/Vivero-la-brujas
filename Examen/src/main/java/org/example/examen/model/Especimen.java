@@ -4,6 +4,8 @@ import java.time.LocalDate;
 
 public abstract class  Especimen {
 
+    public static final String[] Estaciones = {"Primavera", "Verano","Otoño","Invierno"};
+
     private final String codigo;
     private String nombreCientifico;
     private int alturaCm;
@@ -11,13 +13,18 @@ public abstract class  Especimen {
     private LocalDate fecha;
     private boolean nativo;
 
+    private Pedido pedido;
+
     public Especimen(String codigo, String nombreCientifico, int alturaCm, String estacion, LocalDate fecha, boolean nativo) {
-        this.codigo = codigo;
-        this.nombreCientifico = nombreCientifico;
-        this.alturaCm = alturaCm;
-        this.estacion = estacion;
-        this.fecha = fecha;
-        this.nativo = nativo;
+        if (codigo == null || codigo.isBlank()){
+            throw new IllegalArgumentException("El codigo no puede estar vacio");
+        }
+        this.codigo = codigo.trim().toUpperCase();
+        setNombreCientifico(nombreCientifico);
+        setAlturaCm(alturaCm);
+        setEstacion(estacion);
+        setFecha(fecha);
+        setNativo(nativo);
     }
 
     public abstract String getTipo();
@@ -52,6 +59,22 @@ public abstract class  Especimen {
         }
         return pedido.getCliente().toString();
     }
+
+    public boolean necesitaGuantes(){
+        if (this instanceof Trasplantable t){
+            return t.requiereGuantes();
+        }
+        return false;
+    }
+
+    public String getManipulacion(){
+        if (this instanceof Trasplantable t){
+            return t.precauciones();
+        }
+        return "Arbol no se transplanta. moverlo con cuidado por el tamaño";
+    }
+
+
 
 
 
