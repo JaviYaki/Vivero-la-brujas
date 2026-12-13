@@ -12,7 +12,6 @@ public abstract class  Especimen {
     private String estacion;
     private LocalDate fecha;
     private boolean nativo;
-
     private Pedido pedido;
 
     public Especimen(String codigo, String nombreCientifico, int alturaCm, String estacion, LocalDate fecha, boolean nativo) {
