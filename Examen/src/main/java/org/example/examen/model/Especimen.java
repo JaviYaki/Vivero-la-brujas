@@ -2,7 +2,7 @@ package org.example.examen.model;
 
 import java.time.LocalDate;
 
-public abstract class Especimen {
+public abstract class  Especimen {
 
     private final String codigo;
     private String nombreCientifico;
@@ -20,6 +20,41 @@ public abstract class Especimen {
         this.nativo = nativo;
     }
 
+    public abstract String getTipo();
+
+    public abstract int calcularPrecio();
+
+    public String getTamano(){
+        if(alturaCm <= 60){
+            return "Normal";
+        } else if (alturaCm <= 100) {
+            return "Alto";
+        }
+        return "Grande";
+    }
+
+    public boolean estaDisponible(){
+        return  pedido == null;
+    }
+    public boolean estaEntregado(){
+        return pedido != null && pedido.estaEntregado();
+    }
+    public String getEstado(){
+        if (pedido == null){
+            return "En stock";
+        }
+        return pedido.getEstado();
+    }
+
+    public String getNombreCliente(){
+        if (pedido == null){
+            return "-";
+        }
+        return pedido.getCliente().toString();
+    }
+
+
+
     public String getCodigo() {
         return codigo;
     }
@@ -29,6 +64,12 @@ public abstract class Especimen {
     }
 
     public void setNombreCientifico(String nombreCientifico) {
+        if (nombreCientifico == null || nombreCientifico.isBlank()) {
+            throw new IllegalArgumentException("El nombre cientifico no puede estar vacio");
+        }
+        if (nombreCientifico.trim().length() > 80){
+            throw new IllegalArgumentException("El nombre cientifico no puede tener mas de 80 caracteres");
+        }
         this.nombreCientifico = nombreCientifico;
     }
 
@@ -37,6 +78,9 @@ public abstract class Especimen {
     }
 
     public void setAlturaCm(int alturaCm) {
+        if (alturaCm <1 || alturaCm > 3000){
+            throw new IllegalArgumentException("La altura debe estar entre 1 y 3000 cm");
+        }
         this.alturaCm = alturaCm;
     }
 
@@ -45,6 +89,9 @@ public abstract class Especimen {
     }
 
     public void setEstacion(String estacion) {
+        if (estacion == null){
+            throw new IllegalArgumentException("Seleccione una estación");
+        }
         this.estacion = estacion;
     }
 
@@ -53,6 +100,12 @@ public abstract class Especimen {
     }
 
     public void setFecha(LocalDate fecha) {
+        if (fecha == null){
+            throw new IllegalArgumentException("Selecciona la fecha");
+        }
+        if (fecha.isAfter(LocalDate.now())){
+            throw new IllegalArgumentException("La fecha no puede ser posterior a hor");
+        }
         this.fecha = fecha;
     }
 
@@ -62,5 +115,13 @@ public abstract class Especimen {
 
     public void setNativo(boolean nativo) {
         this.nativo = nativo;
+    }
+
+    public pedido getPedido() {
+        return pedido;
+    }
+
+    public  void setPedido(Pedido pedido){
+        this.pedido = pedido;
     }
 }
