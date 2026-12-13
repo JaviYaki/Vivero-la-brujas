@@ -36,7 +36,7 @@ public class Cliente {
             throw new IllegalArgumentException("El nombre del cliente no puede estar vacío");
         }
         if (nombre.trim().length() < 3 || nombre.trim().length() > 60) {
-            throw new IllegalArgumentException("El nombre del cliente debe tener entre 3 y 60 caracteres")
+            throw new IllegalArgumentException("El nombre del cliente debe tener entre 3 y 60 caracteres");
         }
         this.nombre = nombre.trim();
     }
