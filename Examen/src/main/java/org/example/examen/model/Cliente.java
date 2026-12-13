@@ -27,7 +27,7 @@ public class Cliente {
         this.rut = rut;
     }
 
-    public String getNombre(String nombre) {
+    public String getNombre() {
         return nombre;
     }
 
