@@ -10,7 +10,7 @@ import org.example.examen.model.PlantaOrnamental;
 
 import java.time.LocalDate;
 
-public class FormularioEspecimen {
+public abstract class FormularioEspecimen {
 
     public static final String[] AMBIENTES = {"Interior", "Exterior"};
 
