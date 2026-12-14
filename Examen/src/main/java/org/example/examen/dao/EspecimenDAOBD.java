@@ -81,7 +81,7 @@ public class EspecimenDAOBD implements EspecimenDAO{
             rs.getInt("da_fruto") == 1, rs.getString("color_hoja"), rs.getString("tipo_raiz"));
         } else if (Arbusto.TIPO.equals(tipo)) {
             especimen = new Arbusto(codigo, nombre, altura, estacion, fecha, nativo,
-                    rs.getInt("tiene_espina") == 1, rs.getInt("cerco_vivo") == 1);
+                    rs.getInt("tiene_espinas") == 1, rs.getInt("cerco_vivo") == 1);
         }else {
             throw new SQLException("Tipo de especimen desconocido en la base: "+ tipo);
         }
