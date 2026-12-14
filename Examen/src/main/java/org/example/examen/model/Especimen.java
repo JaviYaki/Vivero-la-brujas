@@ -14,6 +14,7 @@ public abstract class  Especimen {
     private boolean nativo;
     private Pedido pedido;
 
+
     public Especimen(String codigo, String nombreCientifico, int alturaCm, String estacion, LocalDate fecha, boolean nativo) {
         if (codigo == null || codigo.isBlank()){
             throw new IllegalArgumentException("El codigo no puede estar vacio");
@@ -73,9 +74,10 @@ public abstract class  Especimen {
         return "Arbol no se transplanta. moverlo con cuidado por el tamaño";
     }
 
-
-
-
+    @Override
+    public String toString() {
+        return codigo + " - " + nombreCientifico + " ($" + calcularPrecio() + ")";
+    }
 
     public String getCodigo() {
         return codigo;
@@ -139,11 +141,9 @@ public abstract class  Especimen {
         this.nativo = nativo;
     }
 
-    public pedido getPedido() {
-        return pedido;
-    }
-
     public  void setPedido(Pedido pedido){
         this.pedido = pedido;
     }
 }
+
+//ver bien esta clase. me dio un problema pero ni idea de como lo resolvi xddd. creo que fue un erro al hacer push o commit
