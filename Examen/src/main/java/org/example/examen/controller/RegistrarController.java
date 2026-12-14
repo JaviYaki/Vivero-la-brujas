@@ -1,4 +1,4 @@
 package org.example.examen.controller;
 
-public class RegistrarController extends {
+public class RegistrarController {
 }
