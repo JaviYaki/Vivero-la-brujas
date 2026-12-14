@@ -2,6 +2,9 @@
 
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.ColumnConstraints?>
 <?import javafx.scene.layout.GridPane?>
@@ -9,34 +12,46 @@
 <?import javafx.scene.text.Font?>
 
 
-<AnchorPane prefHeight="611.0" prefWidth="968.0" style="-fx-background-color: #F0EAD2;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.examen.controller.HelloController">
-   <children>
-      <Label layoutX="253.0" layoutY="14.0" prefHeight="17.0" prefWidth="463.0" text="Bienvenido a Vivero La Bruja" textAlignment="CENTER">
-         <font>
-            <Font name="Comic Sans MS" size="29.0" />
-         </font>
-      </Label>
-      <GridPane layoutX="14.0" layoutY="146.0" prefHeight="319.0" prefWidth="585.0">
-        <columnConstraints>
-          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-        </columnConstraints>
-        <rowConstraints>
-          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-          <RowConstraints maxHeight="54.0" minHeight="10.0" prefHeight="46.0" vgrow="SOMETIMES" />
-          <RowConstraints maxHeight="52.0" minHeight="10.0" prefHeight="52.0" vgrow="SOMETIMES" />
-            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-        </rowConstraints>
-         <children>
-            <Button fx:id="btnRegistrar" mnemonicParsing="false" prefHeight="25.0" prefWidth="86.0" style="-fx-background-color: ADC178;" text="Registrar" />
-            <Button fx:id="btnVender" mnemonicParsing="false" prefHeight="25.0" prefWidth="86.0" style="-fx-background-color: ADC178;" text="Vender" GridPane.rowIndex="1" />
-            <Button fx:id="btnStock" mnemonicParsing="false" prefHeight="25.0" prefWidth="86.0" style="-fx-background-color: ADC178;" text="Stock" GridPane.rowIndex="2" />
-            <Button fx:id="btnEstadoVenta" mnemonicParsing="false" style="-fx-background-color: ADC178;" text="Estado Venta" GridPane.rowIndex="3" />
-            <Button fx:id="btnBuscar" mnemonicParsing="false" prefHeight="25.0" prefWidth="85.0" style="-fx-background-color: ADC178;" text="Buscar" GridPane.rowIndex="4" />
-            <Button fx:id="btnSalir" mnemonicParsing="false" prefHeight="25.0" prefWidth="85.0" style="-fx-background-color: ADC178;" text="Salir" GridPane.rowIndex="5" />
-         </children>
-      </GridPane>
-   </children>
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" style="-fx-background-color: #F0EAD2;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.examen.controller.InicioController">
+    <children>
+        <Label layoutX="440.0" layoutY="14.0" prefHeight="17.0" prefWidth="463.0" text="Bienvenido a Vivero La Bruja" textAlignment="CENTER">
+            <font>
+                <Font name="Comic Sans MS" size="29.0" />
+            </font>
+        </Label>
+        <GridPane layoutX="30.0" layoutY="146.0" prefHeight="319.0" prefWidth="120.0">
+            <columnConstraints>
+                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="120.0" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="54.0" minHeight="10.0" prefHeight="46.0" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="52.0" minHeight="10.0" prefHeight="52.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            </rowConstraints>
+            <children>
+                <Button fx:id="btnRegistrar" onAction="#onRegistrar" mnemonicParsing="false" prefHeight="25.0" prefWidth="86.0" style="-fx-background-color: ADC178;" text="Registrar" />
+                <Button fx:id="btnVender" onAction="#onVender" mnemonicParsing="false" prefHeight="25.0" prefWidth="86.0" style="-fx-background-color: ADC178;" text="Vender" GridPane.rowIndex="1" />
+                <Button fx:id="btnStock" onAction="#onStock" mnemonicParsing="false" prefHeight="25.0" prefWidth="86.0" style="-fx-background-color: ADC178;" text="Stock" GridPane.rowIndex="2" />
+                <Button fx:id="btnEstadoVenta" onAction="#onEstadoVenta" mnemonicParsing="false" style="-fx-background-color: ADC178;" text="Estado Venta" GridPane.rowIndex="3" />
+                <Button fx:id="btnBuscar" onAction="#onBuscar" mnemonicParsing="false" prefHeight="25.0" prefWidth="85.0" style="-fx-background-color: ADC178;" text="Buscar" GridPane.rowIndex="4" />
+                <Button fx:id="btnSalir" onAction="#onSalir" mnemonicParsing="false" prefHeight="25.0" prefWidth="85.0" style="-fx-background-color: ADC178;" text="Salir" GridPane.rowIndex="5" />
+            </children>
+        </GridPane>
+        <Label layoutX="180.0" layoutY="84.0" text="Búsqueda por código o cliente:" />
+        <TextField fx:id="txtBusqueda" layoutX="400.0" layoutY="80.0" prefWidth="300.0" promptText="Ej: AB12345 o 11111111-1" />
+        <TableView fx:id="tabla" layoutX="180.0" layoutY="120.0" prefHeight="520.0" prefWidth="1060.0">
+            <columns>
+                <TableColumn fx:id="colCodigo" prefWidth="110.0" text="Código" />
+                <TableColumn fx:id="colTipo" prefWidth="150.0" text="Tipo" />
+                <TableColumn fx:id="colNombre" prefWidth="230.0" text="Nombre científico" />
+                <TableColumn fx:id="colCliente" prefWidth="250.0" text="Cliente" />
+                <TableColumn fx:id="colEstado" prefWidth="180.0" text="Estado" />
+                <TableColumn fx:id="colValor" prefWidth="120.0" text="Valor" />
+            </columns>
+        </TableView>
+        <Label fx:id="lblMensaje" layoutX="180.0" layoutY="650.0" minHeight="34.0" prefWidth="1060.0" wrapText="true" />
+    </children>
 </AnchorPane>

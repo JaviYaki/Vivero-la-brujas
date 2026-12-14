@@ -16,9 +16,9 @@
 <?import javafx.scene.text.Font?>
 
 
-<AnchorPane prefHeight="720.0" prefWidth="1280.0" style="-fx-background-color: F0EAD2;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.examen.controller.HelloController">
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" style="-fx-background-color: F0EAD2;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.examen.controller.StockController">
    <children>
-      <TableView layoutX="114.0" layoutY="83.0" prefHeight="328.0" prefWidth="1053.0">
+      <TableView fx:id="tabla" layoutX="114.0" layoutY="83.0" prefHeight="328.0" prefWidth="1053.0">
          <columns>
             <TableColumn fx:id="colCodigo" prefWidth="75.0" text="Código" />
             <TableColumn fx:id="colEspecimen" prefWidth="75.0" text="Espécimen" />
@@ -27,13 +27,14 @@
             <TableColumn fx:id="colEstacion" prefWidth="75.0" text="Estación" />
             <TableColumn fx:id="colFecha" prefWidth="75.0" text="Fecha" />
             <TableColumn fx:id="colNativa" prefWidth="75.0" text="Nativa" />
-            <TableColumn fx:id="colEspina" prefWidth="75.0" text="Espina" />
+            <TableColumn fx:id="colEspina" prefWidth="115.0" text="Espina" />
             <TableColumn fx:id="colCerco" prefWidth="75.0" text="Cerco" />
             <TableColumn fx:id="colColor" prefWidth="75.0" text="Color" />
             <TableColumn fx:id="colRaiz" prefWidth="75.0" text="Raíz" />
             <TableColumn fx:id="colFruto" prefWidth="75.0" text="Fruto" />
             <TableColumn fx:id="colAmbiente" prefWidth="75.0" text="Ambiente" />
             <TableColumn fx:id="colFlor" prefWidth="75.0" text="Flor" />
+            <TableColumn fx:id="colEstado" prefWidth="140.0" text="Estado" />
          </columns>
       </TableView>
       <Label layoutX="600.0" layoutY="14.0" text="Stock">
@@ -150,8 +151,11 @@
             </AnchorPane>
          </content>
       </TitledPane>
-      <Button fx:id="btnGuardar" layoutX="960.0" layoutY="671.0" mnemonicParsing="false" style="-fx-background-color: ADC178;" text="Guardar" />
-      <Button fx:id="btnRegresar" layoutX="1112.0" layoutY="671.0" mnemonicParsing="false" style="-fx-background-color: ADC178;" text="Regresar" />
-      <Button fx:id="btnActualizado" layoutX="826.0" layoutY="671.0" mnemonicParsing="false" style="-fx-background-color: ADC178;" text="Actualizar" />
+      <Button fx:id="btnGuardar" onAction="#onGuardar" layoutX="960.0" layoutY="671.0" mnemonicParsing="false" style="-fx-background-color: ADC178;" text="Guardar" />
+      <Button fx:id="btnRegresar" onAction="#onRegresar" layoutX="1112.0" layoutY="671.0" mnemonicParsing="false" style="-fx-background-color: ADC178;" text="Regresar" />
+      <Button fx:id="btnActualizado" onAction="#onActualizar" layoutX="826.0" layoutY="671.0" mnemonicParsing="false" style="-fx-background-color: ADC178;" text="Actualizar" />
+      <Button fx:id="btnEliminar" onAction="#onEliminar" layoutX="1036.0" layoutY="671.0" mnemonicParsing="false" style="-fx-background-color: ADC178;" text="Eliminar" />
+      <Label fx:id="lblMensaje" layoutX="715" layoutY="610" prefWidth="560" minHeight="34.0" wrapText="true" />
    </children>
 </AnchorPane>
+

@@ -8,9 +8,9 @@ import java.sql.SQLException;
 
 public class ConexionOracle {
 
-    private static final String URL = "jdbc:oracle:thin:@<?????????>TNS_ADMIN=<ruta>";
+    private static final String URL = "jdbc:oracle:thin:@ADMIN?TNS_ADMIN=C:/Wallet_EASX666LHIG0BWD3";
     private static final String USUARIO = "ADMIN";
-    private static final String CLAVE = "clave";
+    private static final String CLAVE = "Papapitufo123";
 
     private ConexionOracle(){
 

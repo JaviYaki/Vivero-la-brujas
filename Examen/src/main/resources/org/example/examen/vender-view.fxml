@@ -14,91 +14,94 @@
 <?import javafx.scene.text.Font?>
 
 
-<AnchorPane prefHeight="720.0" prefWidth="1280.0" style="-fx-background-color: F0EAD2;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.examen.controller.HelloController">
-   <children>
-      <Label layoutX="559.0" layoutY="14.0" text="Venta">
-         <font>
-            <Font name="Comic Sans MS" size="29.0" />
-         </font>
-      </Label>
-      <TitledPane layoutX="35.0" layoutY="106.0" prefHeight="200.0" prefWidth="200.0" text="Cliente">
-         <content>
-            <AnchorPane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: F0EAD2;">
-               <children>
-                  <GridPane layoutX="10.0" layoutY="14.0" prefHeight="156.0" prefWidth="420.0">
-                    <columnConstraints>
-                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-                    </columnConstraints>
-                    <rowConstraints>
-                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                    </rowConstraints>
-                     <children>
-                        <Label text="Rut:" />
-                        <Label text="Nombre:" GridPane.rowIndex="1" />
-                        <Label text="Teléfono:" GridPane.rowIndex="2" />
-                        <TextField fx:id="txtRut" GridPane.columnIndex="1" />
-                        <TextField fx:id="txtNombre" GridPane.columnIndex="1" GridPane.rowIndex="1" />
-                        <TextField fx:id="txtTelefono" GridPane.columnIndex="1" GridPane.rowIndex="2" />
-                        <Button fx:id="btnRegistrar" alignment="CENTER_RIGHT" contentDisplay="RIGHT" mnemonicParsing="false" text="Registrar" GridPane.columnIndex="1" GridPane.rowIndex="3" />
-                     </children>
-                  </GridPane>
-               </children>
-            </AnchorPane>
-         </content>
-      </TitledPane>
-      <TitledPane layoutX="741.0" layoutY="106.0" prefHeight="216.0" prefWidth="420.0" text="Especies">
-         <content>
-            <AnchorPane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: F0EAD2;">
-               <children>
-                  <GridPane layoutX="10.0" layoutY="14.0" prefHeight="154.0" prefWidth="388.0">
-                    <columnConstraints>
-                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-                      <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-                    </columnConstraints>
-                    <rowConstraints>
-                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                      <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                    </rowConstraints>
-                     <children>
-                        <Label text="Planta:" />
-                        <Label text="Árbol:" GridPane.rowIndex="1" />
-                        <Label text="Arbusto:" GridPane.rowIndex="2" />
-                        <ComboBox fx:id="cbxPlanta" prefHeight="25.0" prefWidth="216.0" GridPane.columnIndex="1" />
-                        <ComboBox fx:id="cbxArbusto" prefHeight="25.0" prefWidth="238.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
-                        <ComboBox fx:id="cbxArbol" prefHeight="25.0" prefWidth="210.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
-                        <Button fx:id="btnAgregar" mnemonicParsing="false" text="Agregar" GridPane.columnIndex="1" GridPane.rowIndex="3" />
-                     </children>
-                  </GridPane>
-               </children>
-            </AnchorPane>
-         </content>
-      </TitledPane>
-      <TableView layoutX="35.0" layoutY="360.0" prefHeight="328.0" prefWidth="1126.0">
-        <columns>
-          <TableColumn fx:id="colCodigo" prefWidth="75.0" text="Código" />
-          <TableColumn fx:id="colEspecimen" prefWidth="75.0" text="Espécimen" />
-            <TableColumn fx:id="colNombre" prefWidth="75.0" text="Nombre" />
-            <TableColumn fx:id="colAltura" prefWidth="75.0" text="Altura" />
-            <TableColumn fx:id="colEstacion" prefWidth="75.0" text="Estación" />
-            <TableColumn fx:id="colFecha" prefWidth="75.0" text="Fecha" />
-            <TableColumn fx:id="colNativa" prefWidth="75.0" text="Nativa" />
-            <TableColumn fx:id="colEspina" prefWidth="75.0" text="Espina" />
-            <TableColumn fx:id="colCerco" prefWidth="75.0" text="Cerco" />
-            <TableColumn fx:id="colColor" prefWidth="75.0" text="Color" />
-            <TableColumn fx:id="colRaiz" prefWidth="75.0" text="Raíz" />
-            <TableColumn fx:id="colFruto" prefWidth="75.0" text="Fruto" />
-            <TableColumn fx:id="colAmbiente" prefWidth="75.0" text="Ambiente" />
-            <TableColumn fx:id="colFlor" prefWidth="75.0" text="Flor" />
-            <TableColumn fx:id="colValor" prefWidth="75.0" text="Valor" />
-        </columns>
-      </TableView>
-      <Button fx:id="btnConfirmar" layoutX="1203.0" layoutY="574.0" mnemonicParsing="false" text="Confirmar" />
-      <Button fx:id="btnRegresar" layoutX="1203.0" layoutY="631.0" mnemonicParsing="false" text="Regresar" />
-   </children>
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" style="-fx-background-color: F0EAD2;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.examen.controller.VenderController">
+    <children>
+        <Label layoutX="559.0" layoutY="14.0" text="Venta">
+            <font>
+                <Font name="Comic Sans MS" size="29.0" />
+            </font>
+        </Label>
+        <TitledPane layoutX="35.0" layoutY="106.0" prefHeight="200.0" prefWidth="200.0" text="Cliente">
+            <content>
+                <AnchorPane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: F0EAD2;">
+                    <children>
+                        <GridPane layoutX="10.0" layoutY="14.0" prefHeight="156.0" prefWidth="420.0">
+                            <columnConstraints>
+                                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                            </columnConstraints>
+                            <rowConstraints>
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                            </rowConstraints>
+                            <children>
+                                <Label text="Rut:" />
+                                <Label text="Nombre:" GridPane.rowIndex="1" />
+                                <Label text="Teléfono:" GridPane.rowIndex="2" />
+                                <TextField fx:id="txtRut" onAction="#onBuscarCliente" promptText="12345678-K + Enter" GridPane.columnIndex="1" />
+                                <TextField fx:id="txtNombre" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                                <TextField fx:id="txtTelefono" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                                <Button fx:id="btnRegistrar" onAction="#onRegistrarCliente" alignment="CENTER_RIGHT" contentDisplay="RIGHT" mnemonicParsing="false" text="Registrar" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                            </children>
+                        </GridPane>
+                    </children>
+                </AnchorPane>
+            </content>
+        </TitledPane>
+        <TitledPane layoutX="741.0" layoutY="106.0" prefHeight="216.0" prefWidth="420.0" text="Especies">
+            <content>
+                <AnchorPane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: F0EAD2;">
+                    <children>
+                        <GridPane layoutX="10.0" layoutY="14.0" prefHeight="154.0" prefWidth="388.0">
+                            <columnConstraints>
+                                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                            </columnConstraints>
+                            <rowConstraints>
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                            </rowConstraints>
+                            <children>
+                                <Label text="Planta:" />
+                                <Label text="Árbol:" GridPane.rowIndex="1" />
+                                <Label text="Arbusto:" GridPane.rowIndex="2" />
+                                <ComboBox fx:id="cbxPlanta" prefHeight="25.0" prefWidth="216.0" GridPane.columnIndex="1" />
+                                <ComboBox fx:id="cbxArbusto" prefHeight="25.0" prefWidth="238.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                                <ComboBox fx:id="cbxArbol" prefHeight="25.0" prefWidth="210.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                                <Button fx:id="btnAgregar" onAction="#onAgregar" mnemonicParsing="false" text="Agregar" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                            </children>
+                        </GridPane>
+                    </children>
+                </AnchorPane>
+            </content>
+        </TitledPane>
+        <TableView fx:id="tabla" layoutX="35.0" layoutY="360.0" prefHeight="328.0" prefWidth="1126.0">
+            <columns>
+                <TableColumn fx:id="colCodigo" prefWidth="75.0" text="Código" />
+                <TableColumn fx:id="colEspecimen" prefWidth="75.0" text="Espécimen" />
+                <TableColumn fx:id="colNombre" prefWidth="75.0" text="Nombre" />
+                <TableColumn fx:id="colAltura" prefWidth="75.0" text="Altura" />
+                <TableColumn fx:id="colEstacion" prefWidth="75.0" text="Estación" />
+                <TableColumn fx:id="colFecha" prefWidth="75.0" text="Fecha" />
+                <TableColumn fx:id="colNativa" prefWidth="75.0" text="Nativa" />
+                <TableColumn fx:id="colEspina" prefWidth="115.0" text="Espina" />
+                <TableColumn fx:id="colCerco" prefWidth="75.0" text="Cerco" />
+                <TableColumn fx:id="colColor" prefWidth="75.0" text="Color" />
+                <TableColumn fx:id="colRaiz" prefWidth="75.0" text="Raíz" />
+                <TableColumn fx:id="colFruto" prefWidth="75.0" text="Fruto" />
+                <TableColumn fx:id="colAmbiente" prefWidth="75.0" text="Ambiente" />
+                <TableColumn fx:id="colFlor" prefWidth="75.0" text="Flor" />
+                <TableColumn fx:id="colValor" prefWidth="75.0" text="Valor" />
+            </columns>
+        </TableView>
+        <Button fx:id="btnConfirmar" onAction="#onConfirmar" layoutX="1203.0" layoutY="574.0" mnemonicParsing="false" text="Confirmar" />
+        <Button fx:id="btnRegresar" onAction="#onRegresar" layoutX="1203.0" layoutY="631.0" mnemonicParsing="false" text="Regresar" />
+        <Button fx:id="btnQuitar" onAction="#onQuitar" layoutX="1203.0" layoutY="517.0" mnemonicParsing="false" text="Quitar" />
+        <Label fx:id="lblTotal" layoutX="35.0" layoutY="330.0" style="-fx-font-weight: bold;" />
+        <Label fx:id="lblMensaje" layoutX="480" layoutY="110" prefWidth="250" minHeight="34.0" wrapText="true" />
+    </children>
 </AnchorPane>
