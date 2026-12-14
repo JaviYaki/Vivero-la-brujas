@@ -21,7 +21,7 @@ public class Cliente {
             throw new IllegalArgumentException("El rut no puede estar vacío.");
         }
         rut = rut.trim().toUpperCase();
-        if (!rut.matches("[0-9] {7,8}-[0-9K]")) {
+        if (!rut.matches("[0-9]{7,8}-[0-9K]")) {
             throw new IllegalArgumentException("El rut debe tener el formato 12345678-K (sin puntos).");
         }
         this.rut = rut;

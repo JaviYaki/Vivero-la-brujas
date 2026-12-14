@@ -33,4 +33,11 @@ public class RegistrarController extends FormularioEspecimen {
 
     @FXML
     private void onRegresar() { HelloApplication.cambiarVista("inicio-view.fxml");}
+
+    @FXML
+    private void initialize() {
+        prepararFormulario();
+    }
+
+
 }

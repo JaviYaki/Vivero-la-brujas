@@ -11,7 +11,7 @@ import java.sql.SQLException;
 public class ClienteDAOBD  implements ClienteDAO{
 
     private static final String SQL_BUSCAR = "Select rut, nombre, telefono FROM cliente WHERE rut = ?";
-    private static final String SQL_INSERTAR = "INSERT INTO cliente (rut, nobre, telefono) VALUES (?,?,?)";
+    private static final String SQL_INSERTAR = "INSERT INTO cliente (rut, nombre, telefono) VALUES (?,?,?)";
 
     @Override
     public Cliente buscarPorRut(String rut) throws PersistenciaException {

@@ -26,7 +26,7 @@ public class EspecimenDAOBD implements EspecimenDAO{
 
     private static final String SQL_INSERTAR =
             " INSERT INTO especimen (nombre_cientifico, altura_cm, estacion, fecha, nativo, " +
-                    "da_flor, apta_interior, da_fruto, color_hoja, tipo_raiz " +
+                    "da_flor, apta_interior, da_fruto, color_hoja, tipo_raiz, " +
                     "tiene_espinas, cerco_vivo, tipo, codigo)" +
                     "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)";
 

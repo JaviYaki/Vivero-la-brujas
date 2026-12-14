@@ -11,7 +11,7 @@ public class PlantaOrnamental extends Especimen implements Trasplantable{
 
     public PlantaOrnamental(String codigo, String nombreCientifico, int alturaCm, String estacion, LocalDate fecha, boolean nativo, boolean daFlor, boolean aptaInterior) {
         super(codigo, nombreCientifico, alturaCm, estacion, fecha, nativo);
-        if (!getCodigo().matches("[A-Z] {3} [0-9] {3}")) {
+        if (!getCodigo().matches("[A-Z]{3}[0-9]{3}")) {
             throw new IllegalArgumentException("El código de una planta debe tener 3 letras y 3 números (ej: TLP680)");
         }
         this.daFlor = daFlor;

@@ -4,7 +4,7 @@ import java.time.LocalDate;
 
 public class Arbol extends Especimen {
 
-    public static final String TIPO = "Arbol";
+    public static final String TIPO = "Árbol";
     public static final String[] COLORES_HOJA = {"Verde","Rojiza","Amarilla","Variegada"};
     public static final String[] TIPOS_RAIZ = {"Pivotante","Fasciculada","Superficial"};
 
