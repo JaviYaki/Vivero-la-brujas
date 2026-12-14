@@ -63,7 +63,6 @@ public class BuscarController {
             todos = repositorio.listarEspecimenes();
             lblMensaje.setText("");
         } catch (PersistenciaException e) {
-            lblMensaje.getStyleClass().setAll("label", "mensaje-error");
             lblMensaje.setText(e.getMessage());
         }
         filtrar();

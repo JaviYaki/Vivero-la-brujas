@@ -49,7 +49,6 @@ public class InicioController {
         try {
             todos = repositorio.listarEspecimenes();
         }catch (PersistenciaException e) {
-            lblMensaje.getStyleClass().setAll("label","mensaje-error");
             lblMensaje.setText(e.getMessage());
         }
         filtrar();

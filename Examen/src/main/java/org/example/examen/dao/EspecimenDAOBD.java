@@ -33,7 +33,7 @@ public class EspecimenDAOBD implements EspecimenDAO{
     private static final String SQL_ACTUALIZAR =
             "UPDATE especimen SET nombre_cientifico = ?, altura_cm = ?, estacion = ?, fecha = ?, nativo = ?, " +
                     "da_flor = ?, apta_interior = ?, da_fruto = ?, color_hoja = ?, tipo_raiz = ?, " +
-                    "tiene_espina = ?, cerco_vivo = ? " +
+                    "tiene_espinas = ?, cerco_vivo = ? " +
                     "WHERE codigo = ?";
 
     private static String SQL_ELIMINAR = "DELETE FROM especimen WHERE codigo = ?";

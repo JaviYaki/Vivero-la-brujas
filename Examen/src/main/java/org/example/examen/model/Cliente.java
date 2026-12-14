@@ -52,33 +52,6 @@ public class Cliente {
         this.telefono = telefono.trim();
     }
 
-    // Aquí realizaremos una condición para el dígito verificador del rut
-
-    private boolean dvCorrecto(String rut) {
-        String numero = rut.substring(0, rut.indexOf('-'));
-        char dv = rut.charAt(rut.length() - 1);
-
-        int suma = 0;
-        int multiplicador = 2;
-        for (int i = numero.length() - 1; i >= 0; i--) {
-            suma += Character.getNumericValue(numero.charAt(i)) * multiplicador;
-            multiplicador++;
-            if (multiplicador > 7) {
-                multiplicador = 2;
-            }
-        }
-        int resto = 11 - (suma % 11);
-        char esperado;
-        if (resto == 11) {
-            esperado = '0';
-        } else if (resto == 10) {
-            esperado = 'K';
-        } else {
-            esperado = Character.forDigit(resto, 10);
-        }
-        return dv == esperado;
-    }
-
     @Override
     public String toString() {
         return nombre + " (" + rut + ")";

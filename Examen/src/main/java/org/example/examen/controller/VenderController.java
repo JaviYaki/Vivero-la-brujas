@@ -199,17 +199,14 @@ public class VenderController {
     }
 
     private void mostrarExito(String mensaje) {
-        lblMensaje.getStyleClass().setAll("label", "mensaje-exito");
         lblMensaje.setText(mensaje);
     }
 
     private void mostrarAviso(String mensaje) {
-        lblMensaje.getStyleClass().setAll("label", "mensaje-aviso");
         lblMensaje.setText(mensaje);
     }
 
     private void mostrarError(String mensaje) {
-        lblMensaje.getStyleClass().setAll("label", "mensaje-error");
         lblMensaje.setText(mensaje);
     }
 

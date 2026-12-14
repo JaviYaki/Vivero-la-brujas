@@ -138,12 +138,10 @@ public abstract class FormularioEspecimen {
     }
 
     protected void mostrarExito(String mensaje) {
-        lblMensaje.getStyleClass().setAll("label", "mensaje-exito");
         lblMensaje.setText(mensaje);
     }
 
     protected void mostrarError(String mensaje) {
-        lblMensaje.getStyleClass().setAll("label", "mensaje-error");
         lblMensaje.setText(mensaje);
     }
 }
