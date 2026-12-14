@@ -141,6 +141,10 @@ public abstract class  Especimen {
         this.nativo = nativo;
     }
 
+    public Pedido getPedido() {
+        return pedido;
+    }
+
     public  void setPedido(Pedido pedido){
         this.pedido = pedido;
     }
